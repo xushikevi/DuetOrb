@@ -1,0 +1,17 @@
+/build/
+/bin/
+/obj/
+/.vs/
+*.exe
+*.pdb
+*.zip
+*.user
+*.json
+*.log
+.env*
+*.key
+*.pem
+*.tmp
+ball-position.txt
+appearance.txt
+exchanges/
